@@ -1,5 +1,5 @@
 import "./Hero.css";
-import heroImage from "../assets/hero.png";
+import heroImage from "../assets/hero.jpg";
 
 export default function Hero() {
   return (
@@ -8,16 +8,15 @@ export default function Hero() {
       <div className="hero-left">
 
         <p className="tagline">
-          AUTUMN / WINTER 2026
+          SALE 2026
         </p>
 
         <h1>
-          The art of <span>modern</span> shopping.
+          The  <span>modern</span> Electric Store.
         </h1>
 
         <p className="hero-text">
-          Discover premium products crafted for people
-          who appreciate quality, elegance and simplicity.
+         Power Your World with the Latest Tech
         </p>
 
         <div className="hero-buttons">
@@ -34,14 +33,6 @@ export default function Hero() {
 
       </div>
 
-      <div className="hero-right">
-
-        <img
-          src={heroImage}
-          alt="Hero"
-        />
-
-      </div>
 
     </section>
   );
