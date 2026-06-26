@@ -1,0 +1,86 @@
+.orders-page{
+
+    min-height:100vh;
+
+    background:#0d0d0d;
+
+    color:white;
+
+    padding:70px;
+}
+
+.orders-container{
+
+    max-width:1200px;
+
+    margin:auto;
+}
+
+.orders-container h1{
+
+    font-size:48px;
+
+    margin-bottom:40px;
+}
+
+.order-card{
+
+    background:#181818;
+
+    border:1px solid #2a2a2a;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    transition:.3s;
+}
+
+.order-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.4);
+}
+
+.order-card p{
+
+    color:#999;
+
+    margin-top:8px;
+}
+
+.status{
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+}
+
+.delivered{
+
+    background:#1f7a39;
+
+}
+
+.pending{
+
+    background:#b8860b;
+
+}
+
+.shipped{
+
+    background:#1d4ed8;
+
+}

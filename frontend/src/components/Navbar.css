@@ -1,0 +1,160 @@
+.navbar{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+padding:22px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+backdrop-filter:blur(18px);
+
+background:rgba(15,15,15,.75);
+
+z-index:999;
+
+border-bottom:1px solid rgba(255,255,255,.05);
+
+}
+
+.logo{
+
+font-size:34px;
+
+font-family:'Cormorant Garamond',serif;
+
+letter-spacing:4px;
+
+}
+
+.logo span{
+
+color:#D4AF37;
+
+}
+
+nav{
+
+display:flex;
+
+gap:40px;
+
+align-items:center;
+
+}
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+transition:.3s;
+
+position:relative;
+
+}
+
+nav a:hover{
+
+color:#D4AF37;
+
+}
+
+nav a::after{
+
+content:"";
+
+position:absolute;
+
+bottom:-8px;
+
+left:0;
+
+width:0;
+
+height:2px;
+
+background:#D4AF37;
+
+transition:.3s;
+
+}
+
+nav a:hover::after{
+
+width:100%;
+
+}
+
+.badge{
+
+background:#D4AF37;
+
+color:black;
+
+padding:3px 8px;
+
+border-radius:20px;
+
+margin-left:8px;
+
+font-size:12px;
+
+font-weight:bold;
+
+}
+
+.register{
+
+background:#D4AF37;
+
+color:black;
+
+padding:12px 22px;
+
+border-radius:30px;
+
+font-weight:bold;
+
+}
+
+.register:hover{
+
+color:black;
+
+}
+.logout-btn{
+
+    background:#D4AF37;
+
+    color:black;
+
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.logout-btn:hover{
+
+    transform:translateY(-2px);
+
+}
